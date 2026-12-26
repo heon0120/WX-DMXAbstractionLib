@@ -1,0 +1,15 @@
+/build*/
+/out/
+/.vs/
+.github/modernize/
+__pycache__/
+*.py[cod]
+.venv/
+*.dll
+*.so
+*.lib
+*.exp
+*.obj
+*.log
+*.csv
+.env
