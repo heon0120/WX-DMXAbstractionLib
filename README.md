@@ -1,4 +1,13 @@
 # DMXAbstractionLib
+> [!warning]
+> Development Discontinued.
+> 
+> Active development of this project has been discontinued.
+> No further feature development, updates, or maintenance is planned at this time.
+> Existing source code remains available under its respective license. However, compatibility, stability, and future support are no longer guaranteed.
+
+
+
 
 Send DMX512 frames from C or Python through an FT232RL-based USB-to-RS-485 interface on Windows or Linux. Each context owns one serial port and a background transmitter. Update one channel or a contiguous range while the sender repeats the current frame.
 
